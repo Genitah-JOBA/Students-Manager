@@ -1,0 +1,111 @@
+C:\Users\Lorraine\Documents\Visual Studio 2012\Projects\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\GestionEtudiant.mdf
+C:\Users\Lorraine\Documents\Visual Studio 2012\Projects\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\GestionEtudiant_log.ldf
+C:\Users\Lorraine\Documents\Visual Studio 2012\Projects\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\Gestion_Etudiant.exe.config
+C:\Users\Lorraine\Documents\Visual Studio 2012\Projects\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\Gestion_Etudiant.exe
+C:\Users\Lorraine\Documents\Visual Studio 2012\Projects\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\Gestion_Etudiant.pdb
+C:\Users\Lorraine\Documents\Visual Studio 2012\Projects\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Form1.resources
+C:\Users\Lorraine\Documents\Visual Studio 2012\Projects\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Properties.Resources.resources
+C:\Users\Lorraine\Documents\Visual Studio 2012\Projects\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.csproj.GenerateResource.Cache
+C:\Users\Lorraine\Documents\Visual Studio 2012\Projects\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.exe
+C:\Users\Lorraine\Documents\Visual Studio 2012\Projects\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.pdb
+C:\Users\Lorraine\Documents\Visual Studio 2012\Projects\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.csprojResolveAssemblyReference.cache
+C:\Users\Lorraine\Documents\Visual Studio 2012\Projects\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Inscription.resources
+C:\Users\Lorraine\Documents\Visual Studio 2012\Projects\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Chargement.resources
+C:\Users\Lorraine\Documents\Visual Studio 2012\Projects\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Etudiant.resources
+C:\Users\Lorraine\documents\visual studio 2012\Projects\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Ecolage.resources
+C:\Users\Lorraine\documents\visual studio 2012\Projects\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Matiere.resources
+E:\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\GestionEtudiant.mdf
+E:\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\GestionEtudiant_log (2).ldf
+E:\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\GestionEtudiant_log.ldf
+E:\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\Gestion_Etudiant.exe.config
+E:\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\Gestion_Etudiant.exe
+E:\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\Gestion_Etudiant.pdb
+E:\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Affichage_Note.resources
+E:\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Chargement.resources
+E:\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Ecolage.resources
+E:\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Etudiant.resources
+E:\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Etudiant_gestion.resources
+E:\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Examen.resources
+E:\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Form1.resources
+E:\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Inscription.resources
+E:\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Matiere.resources
+E:\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Properties.Resources.resources
+E:\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.csproj.GenerateResource.Cache
+E:\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.exe
+E:\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.pdb
+E:\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.csprojResolveAssemblyReference.cache
+E:\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Pointage.resources
+E:\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Stage.resources
+E:\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Resultat.resources
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\Gestion_Etudiant.exe.config
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.exe
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.pdb
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\GestionEtudiant.mdf
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\GestionEtudiant_log (2).ldf
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\GestionEtudiant_log.ldf
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\Gestion_Etudiant.exe
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\Gestion_Etudiant.pdb
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.csprojResolveAssemblyReference.cache
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Affichage_Note.resources
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Chargement.resources
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Ecolage.resources
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Etudiant.resources
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Etudiant_gestion.resources
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Examen.resources
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Form1.resources
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Inscription.resources
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Matiere.resources
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Pointage.resources
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Properties.Resources.resources
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Resultat.resources
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Stage.resources
+D:\setra\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.csproj.GenerateResource.Cache
+J:\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\Gestion_Etudiant.exe.config
+J:\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.exe
+J:\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.pdb
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\Gestion_Etudiant.exe.config
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.exe
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.pdb
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\GestionEtudiant.mdf
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\GestionEtudiant_log (2).ldf
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\GestionEtudiant_log.ldf
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\Gestion_Etudiant.exe
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\Gestion_Etudiant.pdb
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.csprojResolveAssemblyReference.cache
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Affichage_Note.resources
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Chargement.resources
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Ecolage.resources
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Etudiant.resources
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Etudiant_gestion.resources
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Examen.resources
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Form1.resources
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Inscription.resources
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Matiere.resources
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Pointage.resources
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Properties.Resources.resources
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Resultat.resources
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Stage.resources
+D:\Projet Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.csproj.GenerateResource.Cache
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\Gestion_Etudiant.exe.config
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.exe
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.pdb
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\GestionEtudiant.mdf
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\GestionEtudiant_log (2).ldf
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\GestionEtudiant_log.ldf
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\Gestion_Etudiant.exe
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\bin\Debug\Gestion_Etudiant.pdb
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.csprojResolveAssemblyReference.cache
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Affichage_Note.resources
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Chargement.resources
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Ecolage.resources
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Etudiant.resources
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Etudiant_gestion.resources
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Examen.resources
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Form1.resources
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Inscription.resources
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Matiere.resources
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Pointage.resources
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Properties.Resources.resources
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Resultat.resources
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.Stage.resources
+D:\Projet-Perso\Gestion_Etudiant\Gestion_Etudiant\obj\Debug\Gestion_Etudiant.csproj.GenerateResource.Cache
